@@ -11,6 +11,7 @@ on your own. Every query and answer was run on PostgreSQL before publishing.
 | Lesson | Video | Pack |
 |---|---|---|
 | SQL Level 1 · Lesson 1: SQL for Beginners: Start Learning SQL in 10 Minutes | [Watch](https://youtu.be/_VX84ebkUz0) | [`sql-01-first-queries/`](sql-01-first-queries/) |
+| SQL Level 1 · Lesson 2: SQL WHERE with AND, OR, IN, BETWEEN | Coming soon | [`sql-02-combining-conditions/`](sql-02-combining-conditions/) |
 
 More packs are added as new lessons are published.
 
